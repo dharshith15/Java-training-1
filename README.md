@@ -1,1 +1,7 @@
-# Java-training-1
+# Java Training Progress
+
+Daily Java programming exercises covering core fundamentals.
+
+## Progress Log
+- **Day 01:** Output Formatting, Variables, Primitive Data Types & Basic Arithmetic ([View Code](./Day-01))
+- **Day 02:** *Coming soon...*
